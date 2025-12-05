@@ -1,0 +1,16 @@
+# Docker volumes (data is stored in Docker volumes, not local files)
+data/
+
+# Environment files with secrets
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
